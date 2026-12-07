@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "publications": [
+  {
+   "pmid": "43130999",
+   "title": "Bifidobacterium longum Subspecies infantis and Retinopathy of Prematurity Severity",
+   "authors": [
+    "Bui T",
+    "Coyner AS",
+    "Ostmo SR",
+    "Chiang MF",
+    "Selesner L",
+    "Jordan BK",
+    "Campbell JP",
+    "Scottoline B",
+    "Young BK"
+   ],
+   "journal": "JAMA Ophthalmol",
+   "date": "2026/12/03",
+   "year": "2026",
+   "doi": "10.1001/jamaophthalmol.2026.5495"
+  },
   {
    "pmid": "42288327",
    "title": "Application of a Quantitative Vascular Severity Score in Retinopathy of Prematurity in the United States and India: New Insights Into Disease Epidemiology and Pathophysiology",
