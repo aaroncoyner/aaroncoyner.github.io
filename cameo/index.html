@@ -15,19 +15,19 @@
   ================================================================
 -->
 <title>Waiver Wire Willy made a personalized video for Dave | Cameo</title>
-<meta name="description" content="Watch the personalized video Waiver Wire Willy made just for Dave. Book your own on Cameo.">
+<meta name="description" content="Watch the personalized video Waiver Wire Willy made just for Zach. Book your own on Cameo.">
 <meta property="og:site_name" content="Cameo">
 <meta property="og:type" content="video.other">
 <meta property="og:title" content="Waiver Wire Willy made a personalized video for Dave">
 <meta property="og:description" content="Watch the personalized video Waiver Wire Willy made just for Dave on Cameo.">
 <meta property="og:url" content="https://aaroncoyner.com/cameo/">
-<meta property="og:image" content="https://img.youtube.com/vi/YOUTUBE_ID/maxresdefault.jpg">
+<meta property="og:image" content="https://img.youtube.com/vi/21JI33J_628/maxresdefault.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Waiver Wire Willy made a personalized video for Dave">
 <meta name="twitter:description" content="Watch the personalized video Waiver Wire Willy made just for Dave on Cameo.">
-<meta name="twitter:image" content="https://img.youtube.com/vi/YOUTUBE_ID/maxresdefault.jpg">
+<meta name="twitter:image" content="https://img.youtube.com/vi/21JI33J_628/maxresdefault.jpg">
 <meta name="theme-color" content="#0b0b0f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff2d6f'/%3E%3Ctext x='32' y='44' font-family='Arial Rounded MT Bold,Arial,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='white'%3Ec%3C/text%3E%3C/svg%3E">
 
@@ -272,7 +272,7 @@
 const CONFIG = {
   // YouTube video ID: the part after "v=" or after "youtu.be/" or "/shorts/".
   // Leave "" to show the "Video coming soon" placeholder.
-  youtubeId: "",
+  youtubeId: "21JI33J_628",
   // Or: a video file in this folder (e.g. "video.mp4"). Used if youtubeId is "".
   videoFile: "",
 
@@ -287,10 +287,10 @@ const CONFIG = {
     price: "$35",
   },
 
-  recipient: "Dave",
-  requester: "The League",
-  occasion: "Pep talk",
-  delivered: "Dec 8, 2026",
+  recipient: "The League of Champions",
+  requester: "Zach",
+  occasion: "Tribute Video",
+  delivered: "Dec 10, 2026",
 
   instructions:
 `Hi! Our buddy Dave is the commissioner of our fantasy football league and he just started a kicker who was on a bye. He's 2-11. Please tell him it's going to be okay, but also that it's not going to be okay.
@@ -342,8 +342,10 @@ if (t.photo) {
 // Video
 const video = $("video");
 if (CONFIG.youtubeId) {
-  video.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(CONFIG.youtubeId)}?rel=0&modestbranding=1&playsinline=1"
-    title="Video from ${t.name}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  const origin = location.protocol.startsWith("http") ? `&origin=${encodeURIComponent(location.origin)}` : "";
+  video.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(CONFIG.youtubeId)}?rel=0&playsinline=1${origin}"
+    title="Video from ${t.name}" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>`;
 } else if (CONFIG.videoFile) {
   video.innerHTML = `<video src="${CONFIG.videoFile}" controls playsinline preload="metadata"></video>`;
 }
