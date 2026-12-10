@@ -262,7 +262,7 @@
   </section>
 </main>
 
-<footer>© 2026 Baron App, Inc. dba Cameo · Terms · Privacy · Help</footer>
+<footer>© 2026 Aaron Coyner · dba Cameo · Terms · Privacy · Help</footer>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -272,14 +272,14 @@
 const CONFIG = {
   // YouTube video ID: the part after "v=" or after "youtu.be/" or "/shorts/".
   // Leave "" to show the "Video coming soon" placeholder.
-  youtubeId: "21JI33J_628",
+  youtubeId: "dj2WFpXWUjM",
   // Or: a video file in this folder (e.g. "video.mp4"). Used if youtubeId is "".
   videoFile: "",
 
   talent: {
     name: "Waiver Wire Willy",
-    category: "Fantasy Football Expert | Former Children's Entertainer | Currently Between Vehicles",
-    bio: "Birthdays, fantasy football punishments, divorces, and whatever else. $35. Don't ask me to fucking sing.",
+    category: "Life Coach | Former Children's Entertainer | Currently Between Vehicles",
+    bio: "Birthdays, fantasy football advice, divorces, whatever. $35. Don't ask me to fucking sing.",
     photo: "avatar.png",          // put a square photo in cameo/ with this name
     rating: 1.7,
     ratingCount: "312",
@@ -289,13 +289,13 @@ const CONFIG = {
 
   recipient: "The League of Champions",
   requester: "Zach",
-  occasion: "Tribute Video",
-  delivered: "Dec 10, 2026",
+  occasion: "Low Score",
+  delivered: "Dec 9, 2026",
 
   instructions:
-`Hi! Our buddy Dave is the commissioner of our fantasy football league and he just started a kicker who was on a bye. He's 2-11. Please tell him it's going to be okay, but also that it's not going to be okay.
+`Roast my fantasy team "White Broncos" for losing my fantasy football matchup this week against Shao Khan and Chubba, while also finishing lowest score. I'm a good manager, but I started Sam Darnold thinking he would be my saving grace verse the Cowgirls. Would love your advice. If I can't find another win in the last week of the season, the season might be over.
 
-Bonus points if you mention his team name, "Pizza Hut Brady Bunch."`,
+Cheers to another trashy week for the White Broncos. Thanks, Willy!`,
 
   reviews: [
     { who: "Mike T.", when: "2 days ago", stars: 3, text: "Booked for my league's last-place punishment. Willy roasted him for 4 minutes, then asked if anyone had a couch he could crash on. Video was filmed in a Wendy's parking lot." },
@@ -370,14 +370,8 @@ function toast(msg) {
   clearTimeout(toast.timer);
   toast.timer = setTimeout(() => el.classList.remove("show"), 1800);
 }
-$("share").onclick = async () => {
-  const url = location.href;
-  if (navigator.share) {
-    try { await navigator.share({ title: document.title, url }); } catch (e) {}
-  } else {
-    try { await navigator.clipboard.writeText(url); toast("Link copied"); } catch (e) { toast(url); }
-  }
-};
+
+$("share").onclick = () => toast("Sharing is only available through the Cameo app");
 $("download").onclick = () => toast("Download available in the Cameo app");
 $("bookBtn").onclick = (e) => { e.preventDefault(); toast(`${t.name} is currently unavailable`); };
 </script>
